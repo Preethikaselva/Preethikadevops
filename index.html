@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Preethika S. — AWS and Linux portfolio with hands-on training labs and publishing operations experience.">
+  <title>Preethika S. | Cloud Engineer Portfolio</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #101918;
+      --panel: #172523;
+      --border: #354944;
+      --ink: #f4f7ef;
+      --muted: #b9cac2;
+      --accent: #c8f483;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 1rem/1.65 system-ui, sans-serif; }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+    .wrap { width: min(100% - 2.5rem, 68rem); margin-inline: auto; }
+    header { border-bottom: 1px solid var(--border); }
+    nav { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .5rem 2rem; padding-block: 1.1rem; }
+    nav a { text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    .brand { color: var(--ink); font-weight: 750; }
+    .links { display: flex; flex-wrap: wrap; gap: .5rem 1.15rem; }
+    section { padding-block: clamp(2.6rem, 7vw, 5rem); border-bottom: 1px solid var(--border); }
+    .hero { padding-block: clamp(4rem, 11vw, 8rem); }
+    .eyebrow { margin: 0 0 .65rem; color: var(--accent); font: .85rem/1.5 ui-monospace, monospace; }
+    h1, h2, h3 { line-height: 1.12; margin: 0 0 .65em; }
+    h1 { max-width: 14ch; margin-bottom: .3em; font-size: clamp(3rem, 9vw, 6.5rem); letter-spacing: -.065em; }
+    h2 { font-size: clamp(1.9rem, 5vw, 3.25rem); letter-spacing: -.04em; }
+    h3 { font-size: 1.25rem; }
+    p { max-width: 64ch; }
+    p, li { color: var(--muted); }
+    .intro { font-size: clamp(1.05rem, 3vw, 1.3rem); }
+    .button { display: inline-block; margin-top: .65rem; padding: .7rem 1.1rem; border-radius: .45rem; color: #151e12; background: var(--accent); font-weight: 750; text-decoration: none; }
+    .button:hover { background: #e0ffb2; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1rem; margin-top: 1.5rem; }
+    .card { padding: 1.35rem; border: 1px solid var(--border); border-radius: .85rem; background: var(--panel); }
+    .card p { margin-bottom: .85rem; }
+    summary { color: var(--accent); cursor: pointer; }
+    details ul, .experience ul { padding-left: 1.2rem; }
+    footer { padding-block: 1.5rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="brand" href="#home">Preethika S.</a>
+      <div class="links">
+        <a href="#labs">AWS labs</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wrap" id="home">
+    <section class="hero" aria-labelledby="name">
+      <p class="eyebrow">AWS · Linux · Cloud Support</p>
+      <h1 id="name">Preethika S.</h1>
+      <p class="intro">I’m preparing for a cloud engineering role through hands-on AWS and Linux training at Besant Technologies. My background is in computer science and publishing operations.</p>
+      <a class="button" href="#labs">Explore my AWS labs</a>
+    </section>
+
+    <section id="labs" aria-labelledby="labs-title">
+      <p class="eyebrow">Hands-on training</p>
+      <h2 id="labs-title">AWS practice labs</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Launch a Linux EC2 instance</h3>
+          <p>Practiced launching an EC2 instance and connecting to it over SSH using MobaXterm.</p>
+          <details>
+            <summary>What I practiced</summary>
+            <ul>
+              <li>Choosing an Amazon Machine Image and instance type.</li>
+              <li>Using a key pair for SSH authentication and a security group to control network access.</li>
+            </ul>
+          </details>
+        </article>
+        <article class="card">
+          <h3>Attach an EBS volume</h3>
+          <p>Practiced attaching additional storage to an EC2 instance.</p>
+          <details>
+            <summary>What I learned</summary>
+            <p>An EBS volume must be in the same Availability Zone as the instance it attaches to.</p>
+          </details>
+        </article>
+        <article class="card">
+          <h3>Create an EBS snapshot</h3>
+          <p>Practiced creating a point-in-time backup of an EBS volume.</p>
+          <details>
+            <summary>What I learned</summary>
+            <p>A snapshot can be used to create a new EBS volume to recover data.</p>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Technical skills</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Amazon Web Services</h3>
+          <p>EC2, EBS volumes and snapshots, security groups, key pairs, and Availability Zones.</p>
+        </article>
+        <article class="card">
+          <h3>Linux fundamentals</h3>
+          <p>Users and groups, file permissions, filesystems, disk management, processes, memory, networking, and package management.</p>
+        </article>
+        <article class="card">
+          <h3>Tools and programming</h3>
+          <p>AWS Management Console, MobaXterm, SSH, and academic foundations in C, C++, and Java.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="experience" id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience and education</h2>
+      <h3>Publishing Coordinator · Vijay Nicole Imprints</h3>
+      <ul>
+        <li>Maintain book listings and metadata for e-commerce and publishing partners.</li>
+        <li>Handle seller operations, coordinate website content updates, and organize catalog records.</li>
+        <li>Coordinate with authors, internal teams, and external partners to track publishing and promotional deliverables.</li>
+      </ul>
+      <p><strong>Education</strong> · B.Sc. Computer Science, Periyar University · MBA Technology Management, Anna University (in progress).</p>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Get in touch</h2>
+      <p>I’m interested in Cloud Engineer, AWS Cloud Support, and Linux Administrator opportunities in Chennai or remote.</p>
+      <!-- Replace both occurrences of you@example.com with your professional email. -->
+      <a href="mailto:you@example.com">you@example.com</a>
+    </section>
+  </main>
+
+  <footer class="wrap">Preethika S. · Cloud Engineer Portfolio</footer>
+</body>
+</html>
